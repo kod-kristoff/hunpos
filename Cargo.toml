@@ -20,3 +20,4 @@ name = "tagandtest"
 path = "src/bin/tagandtest.rs"
 
 [dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
