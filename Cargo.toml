@@ -3,4 +3,20 @@ name = "hunpos"
 version = "0.1.0"
 edition = "2024"
 
+[lib]
+name = "hunpos"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hunpos-tagr"
+path = "src/bin/tagger.rs"
+
+[[bin]]
+name = "hunpos-trainr"
+path = "src/bin/trainer.rs"
+
+[[bin]]
+name = "tagandtest"
+path = "src/bin/tagandtest.rs"
+
 [dependencies]
